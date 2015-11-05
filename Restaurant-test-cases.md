@@ -1,0 +1,1 @@
+##Get random restaurant from all available restaurants
