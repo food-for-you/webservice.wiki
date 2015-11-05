@@ -1,9 +1,9 @@
 ##Get taggings by specific meal type and restaurant
 
-##Save taggings object
+##Save tagging object
 
-##Delete taggings record by taggings id
+##Delete taggings record by tagging id
 
-##Get specific taggings metadata
+##Get specific tagging metadata
 
-##Update specific taggings record 
+##Update specific tagging record 
