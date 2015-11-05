@@ -1,0 +1,1 @@
+##Get random menu from all available menus
