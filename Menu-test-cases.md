@@ -13,3 +13,5 @@
 ##Get specific menu metadata
 
 ##Update specific menu record 
+
+##Get image of specific menu
