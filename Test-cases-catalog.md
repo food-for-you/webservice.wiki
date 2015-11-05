@@ -1,4 +1,4 @@
-1. Menu
-2. Restaurant
-3. Tagging
-4. Tag
+1. [Menu](../Menu-test-cases)
+2. [Restaurant](../Restaurant-test-cases)
+3. [Tagging](../Tagging-test-cases)
+4. [Tag](../Tag-test-cases)
