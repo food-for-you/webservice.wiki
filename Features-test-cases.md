@@ -38,7 +38,9 @@
 2. If menu exist, return successful message with the metadata of specific menu
 
 ##Update specific menu record 
-
+1. Update the specific with modifying menu name -> Menu name can be updated successfully
+2. Update the specific with modifying menu price -> Menu price can be updated successfully
+3. Update the specific without any identifier -> Update failed
 
 ##Get image of specific menu
 1. If the image type of specific menu is png, return image/png -> True
