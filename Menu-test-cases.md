@@ -8,11 +8,6 @@
 2. No menu in database, the total count of menu should be 0 -> True
 3. Insert two menus into database, the total count of menu should equal to 2 - True
 
-##Get random restaurant from all available restaurants
-1. Insert one restaurant into database, return one restaurant  -> True
-2. No menu in database, return null -> True
-3. Insert two restaurant into database, return one restaurant -> True
-
 ##Get random menu from specific restaurant
 1. Insert one menu to a specific restaurant, it should return one menu with rid property equals to the rid of the specific restaurant -> True
 2. No restaurant exist, return null -> True
