@@ -29,11 +29,15 @@
 3. Save two menus, more than one menu can be saved -> True
 
 ##Delete menu record by menu id
-1. Menu can be deleted with valid menu id -> True
+1. Menu can be deleted with valid menu id, deleted menu should not still in the database -> True
 2. Delete menu with invalid menu id (including incorrect menu id and no menu exist), return menu not found -> True
+3. More than one menu can be deleted - True
 
 ##Get specific menu metadata
+1. If no menu exists, return fail message as menu not found -> True
+2. If menu exist, return successful message with the metadata of specific menu
 
 ##Update specific menu record 
+
 
 ##Get image of specific menu
