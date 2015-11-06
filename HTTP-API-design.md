@@ -42,6 +42,6 @@ Request to get a specific restaurant by `rid` from database.
 Request to get a specific image of an restaurant by `rid` from server.
 
     GET HTTP 1.1
-    /restaurant/{lid}/image
+    /restaurant/{rid}/image
     header: accept: image/jpeg, image/png, image/gif, application/json
 
