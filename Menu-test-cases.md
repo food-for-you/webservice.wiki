@@ -41,3 +41,8 @@
 
 
 ##Get image of specific menu
+1. If the image type of specific menu is png, return image/png -> True
+2. If the image type of specific menu is gif, return image/gif -> True
+3. If the image type of specific menu is jpg, return image/jpg -> True
+4. If the image type of specific menu is unknow, return Application/json -> True
+5. If no image exist for the specific menu, return default image -> True
