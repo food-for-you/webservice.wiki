@@ -1,27 +1,29 @@
 ##Get random restaurant from all available restaurants
-1. Insert one restaurant into database, return one restaurant  -> True
-2. No menu in database, return null -> True
-3. Insert two restaurant into database, return one restaurant -> True
+1. Get restaurant when more than one restaurants exist in the database -> return one restaurant
+2. Get restaurant with no restaurant exists in the database -> return null
+3. Get restaurant when only one restaurant exist in the database -> return one restaurant
 
 ##Count number of restaurant from all available restaurants
-1. No restaurant exist, return 0 -> True
-2. Two Restaurant exist, return number 2 -> True
+1. Count without restaurant exists -> return 0
+2. Count with more than one restaurants in the database -> return 2
 
 ##Save restaurant object
-1. Save one valid restaurant, then one restaurant in database -> True
-2. Invalid type of restaurant, unable to save -> True
-3. Save two restaurants, more than one restaurant can be saved -> True
+1. Save one valid restaurant -> restaurant can be saved in database
+2. Save restaurant with invalid type -> restaurant cannot be saved
+3. Save two restaurants -> both restaurants can be saved
 
 ##Delete restaurant record by restaurant id
-1. Restaurant can be deleted with valid restaurant id, deleted restaurant should not still in the database -> True
-2. Delete restaurant with invalid restaurant id (including incorrect restaurant id and no restaurant exist), return restaurant not found -> True
+1. Delete restaurant with valid rid -> the corresponding restaurant can be deleted and this record is no long in the DB
+2. Delete restaurant with invalid restaurant id -> return restaurant not found
 3. More than one restaurant can be deleted - True
 
 ##Get specific restaurant metadata
-1. If no restaurant exists, return fail message as restaurant not found -> True
-2. If restaurants exist, return successful message with the metadata of specific restaurant -> True
+1. Get metadata when no restaurant exists -> return fail message as restaurant not found
+2. Get metadata when restaurants exist -> return successful message with the metadata of specific restaurant
 
 ##Update specific restaurant record 
 1. Update the specific with modifying restaurant name -> restaurant name can be updated successfully
-2. Update the specific with modifying restaurant price -> restaurant price can be updated successfully
-3. Update the specific without any identifier -> Update failed
+2. Update the specific with modifying restaurant address -> restaurant address can be updated successfully
+3. Update the specific with modifying restaurant phone -> restaurant phone can be updated successfully
+4. Update the specific with modifying restaurant postalcode -> restaurant postalcode can be updated successfully
+5. Update the specific without any identifier -> Update failed
