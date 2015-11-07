@@ -1,6 +1,3 @@
-##Get taggings by specific meal type and restaurant
-
-
 ##Save tagging object
 1. Save one tagging -> one tagging should be in database
 2. Invalid type of tagging -> unable to save
