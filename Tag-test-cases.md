@@ -9,9 +9,13 @@
 3. Delete tag with no tag exists -> return tag not found
 4. More than one tag can be deleted - True
 
-##Get specific tag metadata
+##Get specific tag metadata by tag id
 1. If no tag exists, return fail message as tag not found -> True
 2. If tags exist, return successful message with the metadata of specific tag -> True
+
+##Get specific tag metadata by tag name
+1. If no corresponding tag exists -> fail message as tag not found
+2. If tags exist -> return successful message with the metadata of specific tag
 
 ##Update specific tag record 
 1. Update the specific with modifying tag name -> Tag name can be updated successfully
