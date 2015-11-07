@@ -14,9 +14,8 @@
 3. Restaurant exist but no menu exist, return null -> True
 
 ##Count menu number of specific restaurant
-1. No restaurant exist, return 0 -> True
-2. Restaurant exist but no menu exist, return 0 -> True
-3. Restaurant exist with 2 menus, return number 2 -> True
+1. Count without menu exists -> return 0
+2. Count with more than one menu in the database -> return 2
 
 ##Save menu object
 1. Save one menu, one menu in database -> True
