@@ -1,7 +1,7 @@
 ##Get random menu from all available menus
-1. Input one menu into database, return one menu  -> True
-2. No menu in database, return null -> True
-3. Input two menus into database, return one menu -> True
+1. Get menu with only one menu in DB -> return one menu
+2. Get menu without menu in DB -> return null
+3. Get menu with more than one menu in DB -> return one menu
 
 ##Count menu number of all available menus
 1. Insert one menu into database, the total count of menu should equal to 1 -> True
