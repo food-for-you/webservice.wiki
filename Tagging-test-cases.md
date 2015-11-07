@@ -13,7 +13,7 @@
 
 ##Get specific tagging metadata
 1. If no tagging exists -> return fail message as tagging not found
-2. If tagging exist -> return successful message with the metadata of specific tagging
+2. If taggings exist -> return successful message with the metadata of specific tagging
 
 ##Update specific tagging record 
 1. Update the specific with modifying tagging name -> tagging name can be updated successfully
