@@ -4,6 +4,9 @@
 3. Tag and Restaurant are valid and found in database, but no available menu found -> call `Get random menu from all available menus`
 4. Tag and restaurant are valid and found in database, and menu available  -> Get a menu randomly by the given Tag from provision Restaurant.
 
+##Count number of menu by given Tag and Restaurant
+1. Just return the result of what SQL return
+
 ##Get random menu from all available menus
 1. Get menu with only one menu in DB -> return one menu
 2. Get menu without menu in DB -> return null
