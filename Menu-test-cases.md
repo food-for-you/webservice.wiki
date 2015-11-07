@@ -1,3 +1,9 @@
+##Get random menu by given Tag and Restaurant
+1. Tag or Restaurant is not valid -> call `Get random menu from all available menus`
+2. Tag or Restaurant is valid but not found in database -> call `Get random menu from all available menus`
+3. Tag and Restaurant are valid and found in database, but no available menu found -> call `Get random menu from all available menus`
+4. Tag and restaurant are valid and found in database, and menu available  -> Get a menu randomly by the given Tag from provision Restaurant.
+
 ##Get random menu from all available menus
 1. Get menu with only one menu in DB -> return one menu
 2. Get menu without menu in DB -> return null
