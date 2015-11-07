@@ -18,18 +18,18 @@
 2. Count with more than one menu in the database -> return 2
 
 ##Save menu object
-1. Save one menu, one menu in database -> True
-2. Invalid type of menu, unable to save -> True
-3. Save two menus, more than one menu can be saved -> True
+1. Save one valid menu -> menu can be saved in database
+2. Save menu with invalid type -> menu cannot be saved
+3. Save two menu -> both menus can be saved
 
 ##Delete menu record by menu id
-1. Menu can be deleted with valid menu id, deleted menu should not still in the database -> True
-2. Delete menu with invalid menu id (including incorrect menu id and no menu exist), return menu not found -> True
-3. More than one menu can be deleted - True
+1. Delete menu with valid rid -> the corresponding menu can be deleted and this record is no long in the DB
+2. Delete menu with invalid menu id -> return menu not found
+3. More than one restaurant can be deleted - True
 
 ##Get specific menu metadata
-1. If no menu exists, return fail message as menu not found -> True
-2. If menu exist, return successful message with the metadata of specific menu
+1. Get metadata when no menu exists -> return fail message as menu not found
+2. Get metadata when menus exist -> return successful message with the metadata of specific menu
 
 ##Update specific menu record 
 1. Update the specific with modifying menu name -> Menu name can be updated successfully
