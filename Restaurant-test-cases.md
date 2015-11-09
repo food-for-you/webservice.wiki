@@ -27,3 +27,11 @@
 3. Update the specific with modifying restaurant phone -> restaurant phone can be updated successfully
 4. Update the specific with modifying restaurant postalcode -> restaurant postalcode can be updated successfully
 5. Update the specific without any identifier -> Update failed
+
+##Get image of specific menu
+
+If the image type of specific menu is png, return image/png -> True
+If the image type of specific menu is gif, return image/gif -> True
+If the image type of specific menu is jpg, return image/jpg -> True
+If the image type of specific menu is unknow, return Application/json -> True
+If no image exist for the specific menu, return default image -> True
